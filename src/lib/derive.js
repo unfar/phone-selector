@@ -60,13 +60,14 @@ export function shortChip(p) {
 /* ---------------- 基础评分 ---------------- */
 
 const CHIP_RULES = [
-  [/骁龙8\s*Elite\s*Extreme|骁龙8\s*Elite\s*6|第五代骁龙8|天玑9600|天玑9500|麒麟9030|A19/i, 96],
+  [/骁龙8\s*Elite\s*Extreme|骁龙8\s*Elite\s*6|第五代骁龙8|骁龙8\s*Gen\s*5|天玑9600|天玑9500|麒麟9030|A19/i, 96],
   [/骁龙8\s*Elite\s*5|天玑9400|麒麟9020|A18|Exynos\s*2500/i, 92],
   [/骁龙8\s*Elite\s*1|骁龙8\s*Gen\s*3|骁龙8s\s*Gen\s*4|天玑9300|麒麟9010|Exynos\s*2400/i, 86],
   [/骁龙8s\s*Gen\s*3|骁龙8\s*Gen\s*2|天玑9200|麒麟9000|Exynos\s*2200/i, 80],
-  [/骁龙7\+\s*Gen\s*3|天玑8400|天玑8350|天玑8300|麒麟8020|麒麟8000/i, 72],
+  [/骁龙7\+\s*Gen\s*3|天玑8400|天玑8350|天玑8300|天玑8600|麒麟8020|麒麟8000/i, 72],
   [/骁龙7\s*Gen\s*4|骁龙7s\s*Gen\s*3|骁龙7\s*Gen\s*3|天玑7300|天玑7200/i, 63],
-  [/骁龙6\s*Gen|天玑6360|天玑6300|天玑6080|麒麟7100/i, 50],
+  [/骁龙[46]\s*Gen|天玑6360|天玑6300|天玑6080|麒麟7100/i, 50],
+  [/麒麟8030|麒麟8020A/i, 68],
 ]
 
 function chipScore(p) {
@@ -440,14 +441,14 @@ export function compareConclusion(items) {
 /* ---------------- M2：筛选维度 ---------------- */
 
 export const CHIP_FAMILIES = [
-  { id: 'snap8', label: '骁龙 8 系', re: /骁龙8/ },
-  { id: 'snap7', label: '骁龙 7 系', re: /骁龙7/ },
-  { id: 'snap6', label: '骁龙 6/4 系', re: /骁龙6|骁龙4/ },
-  { id: 'dim9', label: '天玑 9 系', re: /天玑9/ },
-  { id: 'dim8', label: '天玑 8 系', re: /天玑8/ },
-  { id: 'dim7', label: '天玑 7/6 系', re: /天玑7|天玑6/ },
-  { id: 'kirin9', label: '麒麟 9 系', re: /麒麟9/ },
-  { id: 'kirin8', label: '麒麟 8/7 系', re: /麒麟8|麒麟7/ },
+  { id: 'snap8', label: '骁龙 8 系', re: /骁龙\s*8/ },
+  { id: 'snap7', label: '骁龙 7 系', re: /骁龙\s*7/ },
+  { id: 'snap6', label: '骁龙 6/4 系', re: /骁龙\s*[64]/ },
+  { id: 'dim9', label: '天玑 9 系', re: /天玑\s*9/ },
+  { id: 'dim8', label: '天玑 8 系', re: /天玑\s*8/ },
+  { id: 'dim7', label: '天玑 7/6 系', re: /天玑\s*[76]/ },
+  { id: 'kirin9', label: '麒麟 9 系', re: /麒麟\s*9/ },
+  { id: 'kirin8', label: '麒麟 8/7 系', re: /麒麟\s*[87]/ },
   { id: 'apple', label: 'A 系列', re: /^A1\d/ },
   { id: 'exynos', label: 'Exynos', re: /Exynos/i },
 ]

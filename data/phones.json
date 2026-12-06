@@ -147,7 +147,8 @@
     "charge_protocols_source": "ecosystem-huawei",
     "charge_protocols_confidence": "high",
     "has_uw": true,
-    "release_note": "星芒O1标准版已备案待发，7寸四曲屏+麒麟9020系，主打纤薄大屏，参考Mate Air系列"
+    "release_note": "星芒O1标准版已备案待发，7寸四曲屏+麒麟9020系，主打纤薄大屏，参考Mate Air系列",
+    "screen_size": 7.0
   },
   {
     "brand": "OPPO",
@@ -26784,7 +26785,7 @@
     "processor": "麒麟 8030",
     "screen_size": 6.84,
     "screen_type": "1.5K OLED 阔直板宽幅屏",
-    "screen_form": "直屏",
+    "screen_form": "阔直板",
     "refresh_hz": 120,
     "resolution": "2700×1224",
     "ram": "12GB/16GB",
